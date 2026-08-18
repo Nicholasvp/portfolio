@@ -65,9 +65,9 @@ export default function About() {
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.6, delay: i * 0.12, ease }}
               whileHover={{ x: 8 }}
-              className="group rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur transition-colors hover:border-violet/40 hover:bg-white/[0.08]"
+              className="group rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur transition-colors hover:border-secondary/40 hover:bg-white/[0.08]"
             >
-              <h3 className="font-display text-lg font-semibold text-transparent bg-gradient-to-r from-pink to-cyan bg-clip-text">
+              <h3 className="font-display text-lg font-semibold text-transparent bg-gradient-to-r from-primary to-tertiary bg-clip-text">
                 {f.label}
               </h3>
               <p className="mt-1 text-sm leading-relaxed text-gray-400">{f.detail}</p>

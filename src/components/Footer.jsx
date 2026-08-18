@@ -14,11 +14,11 @@ export default function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 sm:flex-row">
         <p className="font-mono text-sm text-gray-500">
           © {year} Nicholas Pinheiro. Built with{' '}
-          <span className="text-pink">♥</span> and lots of gradients.
+          <span className="text-primary">♥</span> and lots of gradients.
         </p>
         <a
           href="#home"
-          className="font-mono text-sm text-gray-500 transition-colors hover:text-cyan-300"
+          className="font-mono text-sm text-gray-500 transition-colors hover:text-tertiary"
         >
           back to top ↑
         </a>

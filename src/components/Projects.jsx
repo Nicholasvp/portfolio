@@ -9,7 +9,7 @@ const PROJECTS = [
     title: 'FeedPlan',
     desc: 'Plan and organize your feed with a clean, focused app experience available on the App Store.',
     tags: ['iOS', 'Swift', 'App Store'],
-    gradient: 'from-pink to-violet',
+    gradient: 'from-primary to-secondary',
     link: 'https://apps.apple.com/us/app/feedplan/id6791223469',
     emoji: '📊',
   },
@@ -17,7 +17,7 @@ const PROJECTS = [
     title: 'Prior List',
     desc: 'A simple, satisfying way to prioritize your tasks and stay on top of what matters most.',
     tags: ['iOS', 'Swift', 'App Store'],
-    gradient: 'from-violet to-cyan',
+    gradient: 'from-secondary to-tertiary',
     link: 'https://apps.apple.com/us/app/prior-list/id6758585416',
     emoji: '📝',
   },
@@ -25,7 +25,7 @@ const PROJECTS = [
     title: 'World Pin',
     desc: 'Pin, explore, and organize places around the world with an intuitive map experience.',
     tags: ['iOS', 'Swift', 'App Store'],
-    gradient: 'from-cyan to-amber',
+    gradient: 'from-tertiary to-accent',
     link: 'https://apps.apple.com/us/app/world-pin/id6770246863',
     emoji: '🕹️',
   },
@@ -47,7 +47,7 @@ function ProjectCard({ p, index }) {
             <span className="drop-shadow">{p.emoji}</span>
           </div>
 
-          <h3 className="font-display text-xl font-semibold text-white transition-colors group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-pink group-hover:to-cyan group-hover:bg-clip-text">
+          <h3 className="font-display text-xl font-semibold text-white transition-colors group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-primary group-hover:to-tertiary group-hover:bg-clip-text">
             {p.title}
           </h3>
           <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-400">{p.desc}</p>
@@ -70,7 +70,7 @@ function ProjectCard({ p, index }) {
             className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white"
             style={{ transform: 'translateZ(30px)' }}
           >
-            <span className="rounded-full border border-white/15 px-5 py-2 transition-colors hover:border-cyan/60 hover:text-cyan-300">
+            <span className="rounded-full border border-white/15 px-5 py-2 transition-colors hover:border-tertiary/60 hover:text-tertiary">
               Open in App Store →
             </span>
           </a>

@@ -11,7 +11,7 @@ export default function SectionTitle({ eyebrow, title, align = 'center' }) {
       transition={{ duration: 0.7, ease }}
       className={align === 'center' ? 'text-center' : 'text-left'}
     >
-      <p className="mb-2 font-mono text-sm tracking-widest text-cyan-300">
+      <p className="mb-2 font-mono text-sm tracking-widest text-tertiary">
         {'// '}{eyebrow}
       </p>
       <h2 className="font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">

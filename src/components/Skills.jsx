@@ -4,11 +4,11 @@ import SectionTitle from './SectionTitle'
 const ease = [0.22, 1, 0.36, 1]
 
 const SKILLS = [
-  { name: 'Flutter / Dart', level: 92, color: '#ff2e88' },
-  { name: 'React & React Native', level: 88, color: '#a855f7' },
-  { name: 'JavaScript / TypeScript', level: 86, color: '#22d3ee' },
-  { name: 'UI / Motion Design', level: 85, color: '#fbbf24' },
-  { name: 'Node.js & APIs', level: 80, color: '#ff2e88' },
+  { name: 'Flutter / Dart', level: 92, color: 'var(--color-primary)' },
+  { name: 'React & React Native', level: 88, color: 'var(--color-secondary)' },
+  { name: 'JavaScript / TypeScript', level: 86, color: 'var(--color-tertiary)' },
+  { name: 'UI / Motion Design', level: 85, color: 'var(--color-accent)' },
+  { name: 'Node.js & APIs', level: 80, color: 'var(--color-primary)' },
 ]
 
 function SkillBar({ skill, index }) {
@@ -33,7 +33,7 @@ function SkillBar({ skill, index }) {
           transition={{ duration: 1.2, delay: index * 0.12, ease }}
           className="h-full rounded-full"
           style={{
-            background: `linear-gradient(90deg, ${skill.color}, #a855f7)`,
+            background: `linear-gradient(90deg, ${skill.color}, var(--color-secondary))`,
             boxShadow: `0 0 12px ${skill.color}66`,
           }}
         />
@@ -75,7 +75,7 @@ export default function Skills() {
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.4, delay: i * 0.06, ease }}
                 whileHover={{ y: -4, scale: 1.08, rotate: -3 }}
-                className="animate-float cursor-default rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-mono text-sm text-gray-200 transition-colors hover:border-cyan/50 hover:text-white"
+                className="animate-float cursor-default rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-mono text-sm text-gray-200 transition-colors hover:border-tertiary/50 hover:text-white"
                 style={{ animationDelay: `${i * 0.3}s` }}
               >
                 {t}

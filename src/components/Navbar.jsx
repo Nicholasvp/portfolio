@@ -26,7 +26,7 @@ export default function Navbar() {
             href="#home"
             className="font-display text-xl font-bold tracking-tight text-white"
           >
-            np<span className="bg-gradient-to-r from-pink to-cyan bg-clip-text text-transparent">.</span>
+            np<span className="bg-gradient-to-r from-primary to-tertiary bg-clip-text text-transparent">.</span>
           </a>
         </Magnetic>
 
@@ -39,7 +39,7 @@ export default function Navbar() {
                   className="group relative text-sm font-medium text-gray-300 transition-colors hover:text-white"
                 >
                   {l.label}
-                  <span className="absolute -bottom-1 left-0 h-px w-0 bg-gradient-to-r from-pink via-violet to-cyan transition-all duration-300 group-hover:w-full" />
+                  <span className="absolute -bottom-1 left-0 h-px w-0 bg-gradient-to-r from-primary via-secondary to-tertiary transition-all duration-300 group-hover:w-full" />
                 </a>
               </Magnetic>
             </li>

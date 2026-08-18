@@ -2,10 +2,10 @@ import { useMemo } from 'react'
 import { motion } from 'framer-motion'
 
 const BLOB_COLORS = [
-  'rgba(255, 46, 136, 0.5)',
-  'rgba(168, 85, 247, 0.5)',
-  'rgba(34, 211, 238, 0.45)',
-  'rgba(251, 191, 36, 0.35)',
+  'rgba(var(--color-primary-rgb), 0.5)',
+  'rgba(var(--color-secondary-rgb), 0.5)',
+  'rgba(var(--color-tertiary-rgb), 0.45)',
+  'rgba(var(--color-accent-rgb), 0.35)',
 ]
 
 function Particles({ count = 24 }) {
@@ -58,19 +58,19 @@ export default function GradientBackground() {
     <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-base">
       <div
         className="gradient-blob absolute -top-40 -left-40 h-[60vh] w-[60vh] rounded-full blur-[110px]"
-        style={{ background: 'rgba(255, 46, 136, 0.35)' }}
+        style={{ background: 'rgba(var(--color-primary-rgb), 0.35)' }}
       />
       <div
         className="gradient-blob-slow absolute top-1/3 -right-40 h-[55vh] w-[55vh] rounded-full blur-[110px]"
-        style={{ background: 'rgba(168, 85, 247, 0.35)' }}
+        style={{ background: 'rgba(var(--color-secondary-rgb), 0.35)' }}
       />
       <div
         className="gradient-blob absolute -bottom-40 left-1/4 h-[60vh] w-[60vh] rounded-full blur-[120px]"
-        style={{ background: 'rgba(34, 211, 238, 0.22)' }}
+        style={{ background: 'rgba(var(--color-tertiary-rgb), 0.22)' }}
       />
       <div
         className="gradient-blob-slow absolute top-2/3 left-2/3 h-[40vh] w-[40vh] rounded-full blur-[100px]"
-        style={{ background: 'rgba(251, 191, 36, 0.18)' }}
+        style={{ background: 'rgba(var(--color-accent-rgb), 0.18)' }}
       />
       <Particles />
       <div

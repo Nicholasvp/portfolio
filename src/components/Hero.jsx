@@ -31,7 +31,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8, delay: 0.2 }}
-        className="mb-6 font-mono text-sm tracking-widest text-violet-300"
+        className="mb-6 font-mono text-sm tracking-widest text-secondary"
       >
         {'< hello_world />'}
       </motion.p>
@@ -40,7 +40,7 @@ export default function Hero() {
         <Reveal delay={0.3}>Nicholas</Reveal>
         <br />
         <Reveal delay={0.45}>
-          <span className="bg-gradient-to-r from-pink via-violet to-cyan bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent">
             Pinheiro
           </span>
         </Reveal>
@@ -52,9 +52,9 @@ export default function Hero() {
         transition={{ duration: 0.8, delay: 0.7, ease }}
         className="mt-6 flex items-center gap-2 font-mono text-lg text-gray-300 sm:text-xl"
       >
-        <span className="text-cyan-300">&gt;</span>
+        <span className="text-tertiary">&gt;</span>
         <span>{typed}</span>
-        <span className="cursor-blink inline-block h-5 w-2.5 bg-gradient-to-b from-pink to-cyan" />
+        <span className="cursor-blink inline-block h-5 w-2.5 bg-gradient-to-b from-primary to-tertiary" />
       </motion.div>
 
       <motion.p
@@ -76,7 +76,7 @@ export default function Hero() {
         <Magnetic>
           <a
             href="#projects"
-            className="group relative inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-pink via-violet to-cyan px-8 py-3 font-semibold text-white shadow-lg shadow-violet/30 transition-shadow hover:shadow-xl hover:shadow-violet/50"
+            className="group relative inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-primary via-secondary to-tertiary px-8 py-3 font-semibold text-white shadow-lg shadow-secondary/30 transition-shadow hover:shadow-xl hover:shadow-secondary/50"
           >
             See my work
             <span className="transition-transform duration-300 group-hover:translate-x-1">
@@ -87,7 +87,7 @@ export default function Hero() {
         <Magnetic>
           <a
             href="#contact"
-            className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-8 py-3 font-semibold text-gray-200 backdrop-blur transition-colors hover:border-cyan/50 hover:text-white"
+            className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-8 py-3 font-semibold text-gray-200 backdrop-blur transition-colors hover:border-tertiary/50 hover:text-white"
           >
             Get in touch
           </a>
@@ -106,7 +106,7 @@ export default function Hero() {
           className="flex flex-col items-center gap-2 text-gray-500"
         >
           <span className="font-mono text-[11px] tracking-widest">SCROLL</span>
-          <span className="block h-10 w-px bg-gradient-to-b from-cyan to-transparent" />
+          <span className="block h-10 w-px bg-gradient-to-b from-tertiary to-transparent" />
         </motion.div>
       </motion.div>
     </section>

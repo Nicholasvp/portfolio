@@ -3,13 +3,20 @@
 @theme {
   --color-base: #070712;
   --color-surface: #0e0e1e;
-  --color-pink: #ff2e88;
-  --color-cyan: #22d3ee;
-  --color-violet: #a855f7;
-  --color-amber: #fbbf24;
+  --color-primary: #3b82f6;
+  --color-secondary: #06b6d4;
+  --color-tertiary: #22c55e;
+  --color-accent: #fbbf24;
   --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
   --font-body: 'Inter', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+:root {
+  --color-primary-rgb: 59, 130, 246;
+  --color-secondary-rgb: 6, 182, 212;
+  --color-tertiary-rgb: 34, 197, 94;
+  --color-accent-rgb: 251, 191, 36;
 }
 
 html {
@@ -18,14 +25,14 @@ html {
 
 body {
   margin: 0;
-  background: #070712;
+  background: var(--color-base);
   color: #e5e7eb;
   font-family: var(--font-body);
   overflow-x: hidden;
 }
 
 ::selection {
-  background: rgba(168, 85, 247, 0.45);
+  background: rgba(var(--color-secondary-rgb), 0.45);
   color: #fff;
 }
 
@@ -33,10 +40,10 @@ body {
   width: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #070712;
+  background: var(--color-base);
 }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(#ff2e88, #a855f7, #22d3ee);
+  background: linear-gradient(var(--color-primary), var(--color-secondary), var(--color-tertiary));
   border-radius: 8px;
 }
 
